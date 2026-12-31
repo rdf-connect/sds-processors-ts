@@ -64,7 +64,7 @@
         "prettier": "^3.10.3",
         "ts-node": "^10.9.2",
         "ts-patch": "^4.0.1",
-        "tsc-alias": "^1.9.12",
+        "tsc-alias": "^1.9.13",
         "typescript": "^6.0.3",
         "vitest": "^4.1.12"
     },
