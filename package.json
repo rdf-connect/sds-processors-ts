@@ -36,7 +36,7 @@
         "rdf-canonize": "^5.0.0",
         "rdf-data-factory": "^2.1.0",
         "rdf-lens": "^2.3.0",
-        "rdf-stores": "^2.11.0",
+        "rdf-stores": "^2.11.1",
         "winston": "^3.19.0"
     },
     "devDependencies": {
